@@ -1,0 +1,19 @@
+{
+  "name": "greens-monorepo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "back",
+    "front"
+  ],
+  "scripts": {
+    "start:back": "yarn workspace back start:dev",
+    "start:front": "yarn workspace front start",
+    "start:all": "concurrently \"yarn start:back\" \"yarn start:front\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
